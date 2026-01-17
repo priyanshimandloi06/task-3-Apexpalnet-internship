@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 – Advanced Styling & JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Advanced JavaScript Project</h1>
+        <p>Responsive Design | Quiz | API Data</p>
+    </header>
+
+    <!-- Quiz Section -->
+    <section class="card">
+        <h2>Interactive Quiz</h2>
+        <p id="question"></p>
+        <div id="options"></div>
+        <button onclick="nextQuestion()">Next</button>
+        <p id="score"></p>
+    </section>
+
+    <!-- API Section -->
+    <section class="card">
+        <h2>Random Joke Generator 😂</h2>
+        <button onclick="getJoke()">Get Joke</button>
+        <p id="joke"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
